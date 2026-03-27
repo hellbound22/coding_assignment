@@ -1,0 +1,5 @@
+notice_forms - change register field to description
+notice recipients has a bug somewhere in the SQL query
+husky has a problem installing - fixed by git init on the folder
+students ops - implement it, keeping the code standards used elsewhere in the repo
+student is_active breaks the whole student list if its undefined(only really achievable by messing with sql)
